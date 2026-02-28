@@ -1,0 +1,35 @@
+1.I already have a retail sales dataset in CSV format. 
+Can you help me build a simple Streamlit app that loads the CSV, 
+shows a quick dataset preview, and lets me run OLAP-style analysis from the interface?
+
+2.Please write a clean data-loading function using pandas and Streamlit caching, 
+so the CSV loads once and the app stays fast.
+
+3.In the app, I want to display basic dataset info: number of rows/columns, column names,
+ and a preview of the first rows.”
+
+4.Instead of a complicated interface, can you add a set of buttons where each button triggers
+ one OLAP operation so I can demonstrate it quickly with screenshots?
+
+5.Group & Summarize 
+Create an OLAP query that calculates total revenue by region and shows the results in a sorted table.
+
+6.Slice prompt
+Create a Slice operation that filter data for a single year (2024) and show a meaningful summary like 
+revenue by month.
+
+7.Dice prompt
+Create a Dice operation: filter by multiple conditions at the same time—for example category = Electronics 
+and region = Europe—and display the revenue results grouped by country.
+
+8.Drill-down prompt
+Create a Drill-down analysis: for year 2024, break down revenue by quarter (
+and if possible, keep it clean and easy to read).
+
+9.Compare prompt
+Create a comparison analysis between two years (2023 vs 2024) by region,
+showing both values side-by-side and a difference column.”
+
+10.Error handling prompt 
+Add basic error handling: if the CSV file is missing or columns are not found, 
+show a friendly message in Streamlit instead of crashing.
